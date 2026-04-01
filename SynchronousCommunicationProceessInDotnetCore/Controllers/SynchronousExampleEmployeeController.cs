@@ -34,7 +34,10 @@ namespace SynchronousCommunicationProceessInDotnetCore.Controllers
  1.In Synchronous Communication use Synchronous Methods Only(It menas Without using async,await,Task Keywords in method Preparation Time)
  2.In Asynchronus Communication use Asynchronous Methods Only(it means using Async,await,Task Keywords in Method Preaprtion Time)
  =======================================================================================
-        */
+  =>angular or react or mobile team will send the data to our api.
+  that is called input Payload .(or)Request body(or)input paramtertes.
+=>
+         */
         SynchronousEmployeeServices employeeServices =new SynchronousEmployeeServices();
 //Based on Route name it will call the respective api method.
 //Route is playing a very Keyrole Here.
@@ -60,6 +63,7 @@ namespace SynchronousCommunicationProceessInDotnetCore.Controllers
                 }
                 else
                 {
+//StatusCode() is a method.this method having 2 paramters.1st one is statuscode need to pass 2.pass the userfriendly message.
                     return StatusCode(StatusCodes.Status200OK, empdata);
                 }
             }
